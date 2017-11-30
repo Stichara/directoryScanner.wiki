@@ -10,10 +10,10 @@
 - autoDelete - удалять или не удалять файлы после копирования в сканируемой директории Программа должна поддерживать многопоточность и работать под командной строкой приблизительно со следующим синтаксисом:
 
 c:>java my.app.DirectoryScannerConsole
->scan –input “C:/test/in” –output “C:/test/out” –mask “*test*.xml” –waitInterval 60000 – includeSubfolders false –autoDelete true
->scan –input “C:/test1/in” –output “C:/test1/out” –mask “*test1*.xml” –waitInterval 90000 – includeSubfolders true –autoDelete false
+scan –input “C:/test/in” –output “C:/test/out” –mask “*test*.xml” –waitInterval 60000 – includeSubfolders false –autoDelete true
+scan –input “C:/test1/in” –output “C:/test1/out” –mask “*test1*.xml” –waitInterval 90000 – includeSubfolders true –autoDelete false
 …
->exit
+exit
 c:>
 
 
